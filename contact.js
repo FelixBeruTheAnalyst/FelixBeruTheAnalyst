@@ -114,6 +114,37 @@ if (messageField && charCount) {
     });
 }
 
+// ── PREFILL FROM PRICING LINKS ──
+const pricingMessages = {
+    pro: {
+        subject: 'BeruAnalytics Pro',
+        message: 'Hi Felix, I would like to subscribe to the BeruAnalytics Pro plan. Please share the next steps.'
+    },
+    business: {
+        subject: 'BeruAnalytics Business',
+        message: 'Hi Felix, I would like to talk about the BeruAnalytics Business plan for my organization. Please share the next steps.'
+    }
+};
+
+const planParam = new URLSearchParams(window.location.search).get('plan');
+
+if (planParam && pricingMessages[planParam]) {
+    const subjectField = document.getElementById('subject');
+    const messageInput = document.getElementById('message');
+    const selectedPlan = pricingMessages[planParam];
+
+    if (subjectField) {
+        subjectField.value = selectedPlan.subject;
+        validateField('subject');
+    }
+
+    if (messageInput) {
+        messageInput.value = selectedPlan.message;
+        messageInput.dispatchEvent(new Event('input'));
+        validateField('message');
+    }
+}
+
 // ── FORM SUBMISSION ──
 const contactForm = document.getElementById('contactForm');
 const submitBtn = document.getElementById('submitBtn');
