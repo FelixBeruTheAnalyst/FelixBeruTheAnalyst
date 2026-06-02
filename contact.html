@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Felix Beru Tsinzole | BeruAnalytics</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="contact.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+
+    <!-- ── NAVBAR ── -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <span class="brand-icon">📊</span>
+                    <span class="brand-name">BeruAnalytics</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#pricing">Pricing</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="https://beruanalytics-cvsdhsrrgd3hxsfc2najgq.streamlit.app/"
+                   class="btn btn-outline" target="_blank">Login</a>
+                <a href="https://beruanalytics-cvsdhsrrgd3hxsfc2najgq.streamlit.app/"
+                   class="btn btn-primary" target="_blank">Try Free</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- ── CONTACT HERO ── -->
+    <section class="contact-hero">
+        <div class="container">
+            <div class="contact-hero-content">
+                <span class="section-tag">Contact</span>
+                <h1>Let's Work Together</h1>
+                <p>Available for data analytics projects,
+                consulting, training and collaborations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CONTACT SECTION ── -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>Whether you need data analysis, a custom dashboard,
+                    training sessions or just want to connect I'd love
+                    to hear from you.</p>
+
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="contact-card-icon">📧</div>
+                            <div class="contact-card-content">
+                                <div class="contact-card-title">Email</div>
+                                <a href="mailto:berufelix42@gmail.com"
+                                   class="contact-card-value">
+                                    berufelix42@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-card-icon">📱</div>
+                            <div class="contact-card-content">
+                                <div class="contact-card-title">Phone</div>
+                                <a href="tel:+254797971074"
+                                   class="contact-card-value">
+                                    079-797-1074
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-card-icon">📍</div>
+                            <div class="contact-card-content">
+                                <div class="contact-card-title">Location</div>
+                                <span class="contact-card-value">
+                                    Nairobi, Kenya 🇰🇪
+                                </span>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-card-icon">⏰</div>
+                            <div class="contact-card-content">
+                                <div class="contact-card-title">Availability</div>
+                                <span class="contact-card-value">
+                                    Mon–Fri, 8am–4pm EAT
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Services -->
+                    <div class="services-list">
+                        <h3>What I Can Help With</h3>
+                        <div class="service-item">
+                            <span class="service-icon">📊</span>
+                            <div>
+                                <div class="service-title">Data Analysis & Visualization</div>
+                                <div class="service-desc">Python, Power BI, Streamlit dashboards</div>
+                            </div>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-icon">🤖</span>
+                            <div>
+                                <div class="service-title">AI-Powered Reports</div>
+                                <div class="service-desc">Automated analysis and report generation</div>
+                            </div>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-icon">🎓</span>
+                            <div>
+                                <div class="service-title">Data Analytics Training</div>
+                                <div class="service-desc">Python, visualization, BI tools</div>
+                            </div>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-icon">💼</span>
+                            <div>
+                                <div class="service-title">Consulting</div>
+                                <div class="service-desc">Data strategy and M&E frameworks</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <h2>Send a Message</h2>
+                        <p class="form-subtitle">
+                            I typically respond within 24 hours
+                        </p>
+
+                        <!-- Name -->
+                        <div class="form-group" id="nameGroup">
+                            <label for="name">Full Name *</label>
+                            <div class="input-wrapper">
+                                <input type="text" id="name" name="name"
+                                       placeholder="Your full name"
+                                       autocomplete="name">
+                                <span class="input-icon" id="nameIcon"></span>
+                            </div>
+                            <span class="field-error" id="nameError"></span>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="form-group" id="emailGroup">
+                            <label for="email">Email Address *</label>
+                            <div class="input-wrapper">
+                                <input type="email" id="email" name="email"
+                                       placeholder="your@email.com"
+                                       autocomplete="email">
+                                <span class="input-icon" id="emailIcon"></span>
+                            </div>
+                            <span class="field-error" id="emailError"></span>
+                        </div>
+
+                        <!-- Subject -->
+                        <div class="form-group" id="subjectGroup">
+                            <label for="subject">Subject *</label>
+                            <div class="input-wrapper">
+                                <select id="subject" name="subject">
+                                    <option value="">Select a topic...</option>
+                                    <option value="Data Analysis Project">
+                                        📊 Data Analysis Project
+                                    </option>
+                                    <option value="Dashboard Development">
+                                        📈 Dashboard Development
+                                    </option>
+                                    <option value="AI Report Generation">
+                                        🤖 AI Report Generation
+                                    </option>
+                                    <option value="Training Session">
+                                        🎓 Training Session
+                                    </option>
+                                    <option value="Consulting">
+                                        💼 Consulting
+                                    </option>
+                                    <option value="BeruAnalytics Pro">
+                                        ⭐ BeruAnalytics Pro Subscription
+                                    </option>
+                                    <option value="Other">
+                                        💬 Other
+                                    </option>
+                                </select>
+                                <span class="input-icon" id="subjectIcon"></span>
+                            </div>
+                            <span class="field-error" id="subjectError"></span>
+                        </div>
+
+                        <!-- Message -->
+                        <div class="form-group" id="messageGroup">
+                            <label for="message">
+                                Message *
+                                <span class="char-count" id="charCount">0/500</span>
+                            </label>
+                            <div class="input-wrapper">
+                                <textarea id="message" name="message"
+                                          placeholder="Tell me about your project or what you need help with..."
+                                          rows="5" maxlength="500"></textarea>
+                                <span class="input-icon" id="messageIcon"></span>
+                            </div>
+                            <span class="field-error" id="messageError"></span>
+                        </div>
+
+                        <!-- Budget (optional) -->
+                        <div class="form-group">
+                            <label for="budget">
+                                Budget Range
+                                <span class="optional-tag">optional</span>
+                            </label>
+                            <select id="budget" name="budget">
+                                <option value="">Select budget range...</option>
+                                <option value="Under KES 10,000">Under KES 10,000</option>
+                                <option value="KES 10,000 - 50,000">KES 10,000 — 50,000</option>
+                                <option value="KES 50,000 - 100,000">KES 50,000 — 100,000</option>
+                                <option value="KES 100,000+">KES 100,000+</option>
+                                <option value="Let's discuss">Let's discuss</option>
+                            </select>
+                        </div>
+
+                        <!-- Submit -->
+                        <button type="submit" class="btn btn-primary btn-full"
+                                id="submitBtn">
+                            <span id="submitText">📨 Send Message</span>
+                            <span id="submitSpinner" class="spinner hidden"></span>
+                        </button>
+
+                        <!-- Success message -->
+                        <div class="form-success hidden" id="formSuccess">
+                            <div class="success-icon">✅</div>
+                            <h3>Message Sent!</h3>
+                            <p>Thank you for reaching out. I'll get back
+                            to you within 24 hours.</p>
+                            <button class="btn btn-outline"
+                                    id="sendAnotherBtn">
+                                Send Another Message
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-brand">
+                        <span class="brand-icon">📊</span>
+                        <span class="brand-name" style="color:white;">
+                            BeruAnalytics
+                        </span>
+                    </div>
+                    <p>AI-powered data analytics platform.</p>
+                    <p style="margin-top:8px; font-size:13px;">
+                        Built by Felix Beru Tsinzole<br>
+                        Nairobi, Kenya 🇰🇪
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="index.html#features">Features</a></li>
+                        <li><a href="index.html#pricing">Pricing</a></li>
+                        <li><a href="https://beruanalytics-cvsdhsrrgd3hxsfc2najgq.streamlit.app/"
+                               target="_blank">Launch App</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Portfolio</h4>
+                    <ul>
+                        <li><a href="portfolio.html">My Work</a></li>
+                        <li><a href="https://github.com/FelixBeruTheAnalyst"
+                               target="_blank">GitHub</a></li>
+                        <li><a href="http://www.linkedin.com/in/felix-beru-04b905280"
+                               target="_blank">LinkedIn</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:berufelix42@gmail.com">
+                            berufelix42@gmail.com
+                        </a></li>
+                        <li><a href="tel:+254797971074">079-797-1074</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 BeruAnalytics. Felix Beru Tsinzole. Nairobi.</p>
+                <p>Powered by AI | Data Privacy Committed</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>
